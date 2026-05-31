@@ -1,0 +1,298 @@
+/* Fuel dashboard — dark-mode theme tokens + bespoke components */
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+
+.fuel-root {
+  --bg: #07080B;
+  --bg-2: #0C0E13;
+  --card: #111318;
+  --card-2: #171921;
+  --card-hi: #1C1F29;
+  --line: #1F2230;
+  --line-2: #282C3A;
+  --text: #F2F2F0;
+  --text-2: #A3A7B3;
+  --text-3: #676B7A;
+  --accent: oklch(0.86 0.21 145);
+  --accent-2: oklch(0.78 0.16 65);
+  --accent-3: oklch(0.72 0.18 265);
+  --danger: oklch(0.72 0.2 25);
+  --radius: 16px;
+
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.fuel-root .mono { font-family: 'Geist Mono', ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; }
+.fuel-root .serif { font-family: 'Instrument Serif', serif; font-style: italic; letter-spacing: -0.01em; }
+.fuel-root .money { font-family: 'Geist Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+
+/* ambient background */
+.fuel-bg {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
+}
+.fuel-bg::before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(1200px 700px at 18% -10%, rgba(80,255,160,0.07), transparent 60%),
+    radial-gradient(900px 600px at 110% 10%, rgba(255,180,80,0.05), transparent 55%),
+    radial-gradient(1200px 900px at 50% 120%, rgba(90,120,255,0.05), transparent 60%);
+}
+.fuel-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+
+.fuel-root ::-webkit-scrollbar { width: 8px; height: 8px; }
+.fuel-root ::-webkit-scrollbar-thumb { background: #23262F; border-radius: 8px; }
+.fuel-root ::-webkit-scrollbar-thumb:hover { background: #2E3242; }
+
+/* card */
+.fuel-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+.fuel-card.glass {
+  background: linear-gradient(180deg, rgba(24,26,34,0.6), rgba(14,16,21,0.6));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.fuel-card-hd {
+  padding: 18px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.fuel-card-ttl { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-2); }
+
+/* chip */
+.fuel-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 8px; border-radius: 999px; font-size: 11px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,0.02);
+  color: var(--text-2);
+}
+.fuel-chip.green { color: oklch(0.86 0.21 145); border-color: rgba(120,240,170,0.25); background: rgba(120,240,170,0.06); }
+.fuel-chip.amber { color: oklch(0.82 0.18 65); border-color: rgba(240,190,120,0.25); background: rgba(240,190,120,0.06); }
+.fuel-chip.violet { color: oklch(0.78 0.15 265); border-color: rgba(140,150,240,0.25); background: rgba(140,150,240,0.06); }
+.fuel-chip.red { color: oklch(0.78 0.2 25); border-color: rgba(240,130,110,0.25); background: rgba(240,130,110,0.06); }
+
+.fuel-dot { width: 6px; height: 6px; border-radius: 999px; background: var(--accent); }
+.fuel-pulse { position: relative; }
+.fuel-pulse::after {
+  content: ""; position: absolute; inset: -3px; border-radius: 999px;
+  border: 1px solid currentColor; opacity: .35;
+  animation: fuel-pulse 2.2s ease-out infinite;
+}
+@keyframes fuel-pulse { 0%{transform:scale(.6);opacity:.7} 100%{transform:scale(1.8);opacity:0} }
+
+/* sidebar nav */
+.fuel-nav a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 10px;
+  color: var(--text-2);
+  border-radius: 10px;
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.fuel-nav a:hover { background: rgba(255,255,255,0.03); color: var(--text); }
+.fuel-nav a.active { background: rgba(255,255,255,0.05); color: var(--text); border-color: var(--line); }
+.fuel-nav a.active .ic { color: var(--accent); }
+.fuel-nav .ic { width: 16px; height: 16px; color: var(--text-3); flex-shrink: 0; }
+
+.fuel-kbd {
+  font-family: 'Geist Mono', monospace;
+  font-size: 10px; padding: 2px 6px; border-radius: 5px;
+  background: rgba(255,255,255,0.05);
+  color: var(--text-2);
+  border: 1px solid var(--line);
+}
+
+.fuel-kicker { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-3); font-weight: 600; }
+
+/* entry animation */
+@keyframes fuel-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.fuel-rise { animation: fuel-rise .7s cubic-bezier(.22,1,.36,1) both; }
+
+/* 3d orb wrap */
+.orb-wrap { position: relative; width: 100%; aspect-ratio: 1/1; display: grid; place-items: center; }
+@keyframes fuel-spinY { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
+@keyframes fuel-spinX { from { transform: rotateX(0); } to { transform: rotateX(360deg); } }
+@keyframes fuel-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+.orb-sphere { position: relative; width: 80%; aspect-ratio: 1/1; perspective: 900px; }
+.orb-sphere .core {
+  position: absolute; inset: 16%; border-radius: 50%;
+  background: radial-gradient(55% 55% at 35% 30%, rgba(220,255,230,0.7), rgba(80,200,140,0.4) 40%, rgba(10,22,16,1) 90%);
+  box-shadow: inset -20px -30px 60px rgba(0,0,0,.5), inset 10px 10px 40px rgba(160,255,210,.2), 0 10px 40px rgba(100,240,170,.25);
+  animation: fuel-float 6s ease-in-out infinite;
+}
+.orb-sphere .core::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,0.03) 3px 4px);
+  mix-blend-mode: overlay;
+}
+.orb-sphere .ring {
+  position: absolute; border: 1px solid rgba(160,255,210,0.3); border-radius: 50%;
+  transform-style: preserve-3d;
+}
+.orb-sphere .ring.r1 { inset: 4%; animation: fuel-spinY 14s linear infinite; border-color: rgba(160,255,210,0.35); border-top-color: rgba(160,255,210,0.8); }
+.orb-sphere .ring.r2 { inset: 0%; transform: rotateX(62deg); animation: fuel-spinX 10s linear infinite; border-color: rgba(160,255,210,0.2); border-right-color: rgba(160,255,210,0.7); }
+.orb-sphere .ring.r3 { inset: 8%; transform: rotateY(40deg); animation: fuel-spinY 18s linear infinite reverse; border-color: rgba(255,200,120,0.25); border-left-color: rgba(255,200,120,0.7); }
+.orb-sphere .orbit-dot {
+  position: absolute; width: 6px; height: 6px; background: var(--accent);
+  border-radius: 50%; box-shadow: 0 0 12px var(--accent);
+  top: 4%; left: 50%; margin-left: -3px;
+}
+
+/* orbiting chip: outer spins around center, inner counter-spins so text stays upright */
+@keyframes fuel-ring-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.orb-orbit {
+  position: absolute; inset: 0;
+  pointer-events: none;
+  animation: fuel-ring-spin 16s linear infinite;
+}
+.orb-orbit.reverse { animation: fuel-ring-spin 20s linear infinite reverse; }
+.orb-orbit-dock {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+.orb-orbit-chip {
+  animation: fuel-ring-spin 16s linear infinite reverse;
+  transform-origin: center;
+  display: inline-block;
+  background: rgba(18,20,27,0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px;
+  min-width: 120px;
+  text-align: left;
+  box-shadow: 0 10px 28px -8px rgba(0,0,0,0.55);
+}
+.orb-orbit.reverse .orb-orbit-chip { animation: fuel-ring-spin 20s linear infinite; }
+
+/* category bar */
+.catbar { height: 8px; border-radius: 999px; background: rgba(255,255,255,0.05); overflow: hidden; position: relative; }
+.catbar > i {
+  display: block; height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), oklch(0.75 0.18 120));
+  transform-origin: left;
+}
+.catbar > i.amber { background: linear-gradient(90deg, var(--accent-2), oklch(0.72 0.16 40)); }
+.catbar > i.violet { background: linear-gradient(90deg, var(--accent-3), oklch(0.65 0.16 290)); }
+.catbar > i.red { background: linear-gradient(90deg, var(--danger), oklch(0.68 0.18 10)); }
+.catbar > i.slate { background: linear-gradient(90deg, #5b6170, #9aa0b0); }
+
+@keyframes fuel-grow { from { width: 0; } }
+
+/* table */
+table.fuel-tx { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.fuel-tx th {
+  text-align: left; font-size: 10px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--text-3); font-weight: 600; padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+}
+table.fuel-tx td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.04); color: var(--text); }
+table.fuel-tx tr:hover td { background: rgba(255,255,255,0.02); }
+
+/* ring progress */
+.fuel-ring-svg { transform: rotate(-90deg); }
+.fuel-ring-track { stroke: var(--line); fill: none; }
+.fuel-ring-fill { fill: none; stroke-linecap: round; stroke: url(#fuel-ringGrad); filter: drop-shadow(0 0 10px rgba(120,240,170,0.4)); }
+
+/* ticker marquee */
+.fuel-ticker { display: flex; gap: 40px; animation: fuel-tk 40s linear infinite; white-space: nowrap; }
+@keyframes fuel-tk { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ============================================================
+   MOBILE / RESPONSIVE
+   Desktop-first shell, so below we collapse to a single column,
+   shrink paddings, and swap the sidebar for a slide-in drawer.
+   ============================================================ */
+
+/* Drawer + hamburger visibility — desktop defaults */
+.fuel-hamburger { display: none; }
+.fuel-drawer-backdrop { display: none; }
+
+@media (max-width: 900px) {
+  /* hide desktop sidebar, show hamburger */
+  .fuel-sidebar-desktop { display: none !important; }
+  .fuel-hamburger { display: inline-grid !important; }
+
+  /* Shell paddings shrink */
+  .fuel-root .fuel-main {
+    padding: 18px 14px 56px !important;
+    gap: 18px !important;
+  }
+  .fuel-root .fuel-topbar {
+    padding: 12px 14px !important;
+    gap: 10px !important;
+  }
+  .fuel-root .fuel-topbar h1 { font-size: 19px !important; }
+  .fuel-root .fuel-topbar .serif { font-size: 17px !important; }
+  .fuel-topbar-sync,
+  .fuel-topbar-add-label { display: none !important; }
+  .fuel-topbar-add { padding: 8px 10px !important; }
+
+  /* Force any multi-column inline-style grid to a single column.
+     React serialises the JSX prop to the CSS property name, so match both. */
+  .fuel-root [style*="grid-template-columns"],
+  .fuel-root [style*="gridTemplateColumns"] {
+    grid-template-columns: 1fr !important;
+  }
+  /* Common hard-coded fixed-width patterns */
+  .fuel-root [style*="width: 110px"],
+  .fuel-root [style*="width:110px"] { width: 80px !important; height: 80px !important; }
+
+  /* Tables become horizontally scrollable & tighter */
+  .fuel-root table.fuel-tx { font-size: 12px; }
+  .fuel-root table.fuel-tx th,
+  .fuel-root table.fuel-tx td { padding: 8px 10px !important; }
+  .fuel-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+  /* Card header tightens */
+  .fuel-card-hd { padding: 14px 14px !important; gap: 8px !important; flex-wrap: wrap; }
+
+  /* Ticker: tighter gaps */
+  .fuel-ticker { gap: 24px !important; }
+}
+
+/* Drawer shown only when toggled open on mobile */
+.fuel-drawer-open .fuel-sidebar-desktop {
+  display: flex !important;
+  position: fixed !important;
+  top: 0; left: 0;
+  width: 84vw !important;
+  max-width: 300px;
+  height: 100dvh !important;
+  z-index: 60 !important;
+  transform: translateX(0);
+  box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+}
+.fuel-drawer-open .fuel-drawer-backdrop {
+  display: block;
+  position: fixed; inset: 0;
+  background: rgba(4,6,10,0.55);
+  backdrop-filter: blur(2px);
+  z-index: 55;
+  animation: fuel-fade-in .18s ease;
+}
+@keyframes fuel-fade-in { from { opacity: 0; } to { opacity: 1; } }

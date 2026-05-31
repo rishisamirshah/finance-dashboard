@@ -1,0 +1,63 @@
+{
+  "lastUpdated": "2026-04-17",
+  "source": "demo",
+  "accounts": {
+    "sapphire_checking_0917": {
+      "name": "Sapphire Checking (...8842)",
+      "currentBalance": 5247.63,
+      "transactions": [
+        { "date": "2026-04-05", "description": "PANERA BREAD #3421 AUSTIN TX", "type": "MISC_DEBIT", "amount": -18.43, "balance": 5247.63, "pending": true },
+        { "date": "2026-04-05", "description": "SPOTIFY USA NEW YORK NY", "type": "MISC_DEBIT", "amount": -11.99, "balance": 5266.06, "pending": false },
+        { "date": "2026-04-04", "description": "EXXON MOBIL 83924 AUSTIN TX", "type": "MISC_DEBIT", "amount": -56.12, "balance": 5278.05, "pending": false },
+        { "date": "2026-04-04", "description": "TRADER JOES #298 AUSTIN TX", "type": "MISC_DEBIT", "amount": -78.34, "balance": 5334.17, "pending": false },
+        { "date": "2026-04-03", "description": "NETLFIX.COM LOS GATOS CA", "type": "MISC_DEBIT", "amount": -15.49, "balance": 5412.51, "pending": false },
+        { "date": "2026-04-03", "description": "SHAKE SHACK #192 AUSTIN TX", "type": "MISC_DEBIT", "amount": -22.67, "balance": 5428.00, "pending": false },
+        { "date": "2026-04-02", "description": "ACME CORP PAYROLL DIR DEP", "type": "ACH_CREDIT", "amount": 3450.00, "balance": 5450.67, "pending": false },
+        { "date": "2026-04-02", "description": "ONLINE TRANSFER TO SAV ...6731 TRANSACTION#: 44821", "type": "ACCT_XFER", "amount": -1800, "balance": 2000.67, "pending": false },
+        { "date": "2026-04-01", "description": "PLANET FITNESS AUSTIN TX", "type": "MISC_DEBIT", "amount": -24.99, "balance": 3800.67, "pending": false },
+        { "date": "2026-04-01", "description": "ADOBE CREATIVE CLD SAN JOSE CA", "type": "MISC_DEBIT", "amount": -54.99, "balance": 3825.66, "pending": false },
+        { "date": "2026-03-31", "description": "IN-N-OUT BURGER #42 AUSTIN TX", "type": "MISC_DEBIT", "amount": -13.87, "balance": 3880.65, "pending": false },
+        { "date": "2026-03-31", "description": "H-E-B GROCERY #204 AUSTIN TX", "type": "MISC_DEBIT", "amount": -112.45, "balance": 3894.52, "pending": false },
+        { "date": "2026-03-30", "description": "CINEMARK MOVIES 14 AUSTIN TX", "type": "MISC_DEBIT", "amount": -32.00, "balance": 4006.97, "pending": false },
+        { "date": "2026-03-30", "description": "LYFT *RIDE SAN FRANCISCO CA", "type": "MISC_DEBIT", "amount": -18.50, "balance": 4038.97, "pending": false },
+        { "date": "2026-03-29", "description": "FREELANCE CLIENT ACH PMT", "type": "ACH_CREDIT", "amount": 750.00, "balance": 4057.47, "pending": false },
+        { "date": "2026-03-29", "description": "WHOLE FOODS MKT AUSTIN TX", "type": "MISC_DEBIT", "amount": -67.23, "balance": 3307.47, "pending": false },
+        { "date": "2026-03-28", "description": "PANDA EXPRESS #2841 AUSTIN TX", "type": "MISC_DEBIT", "amount": -11.24, "balance": 3374.70, "pending": false },
+        { "date": "2026-03-28", "description": "BEST BUY #1042 AUSTIN TX", "type": "MISC_DEBIT", "amount": -149.99, "balance": 3385.94, "pending": false },
+        { "date": "2026-03-27", "description": "TOPGOLF AUSTIN TX", "type": "MISC_DEBIT", "amount": -65.00, "balance": 3535.93, "pending": false },
+        { "date": "2026-03-27", "description": "CHEVRON 94821 AUSTIN TX", "type": "MISC_DEBIT", "amount": -51.30, "balance": 3600.93, "pending": false },
+        { "date": "2026-03-26", "description": "DOORDASH*MCDONALDS SAN FRANCISCO CA", "type": "MISC_DEBIT", "amount": -19.45, "balance": 3652.23, "pending": false },
+        { "date": "2026-03-26", "description": "APPLE.COM/BILL 866-712-7753 CA", "type": "MISC_DEBIT", "amount": -10.99, "balance": 3671.68, "pending": false },
+        { "date": "2026-03-25", "description": "RAISING CANES #312 AUSTIN TX", "type": "MISC_DEBIT", "amount": -14.56, "balance": 3682.67, "pending": false },
+        { "date": "2026-03-24", "description": "GAMESTOP #4829 AUSTIN TX", "type": "MISC_DEBIT", "amount": -59.99, "balance": 3697.23, "pending": false },
+        { "date": "2026-03-23", "description": "COSTCO WHSE #482 AUSTIN TX", "type": "MISC_DEBIT", "amount": -198.45, "balance": 3757.22, "pending": false },
+        { "date": "2026-03-22", "description": "ACME CORP PAYROLL DIR DEP", "type": "ACH_CREDIT", "amount": 3450.00, "balance": 3955.67, "pending": false },
+        { "date": "2026-03-22", "description": "ONLINE TRANSFER TO SAV ...6731 TRANSACTION#: 43190", "type": "ACCT_XFER", "amount": -1500, "balance": 505.67, "pending": false },
+        { "date": "2026-03-21", "description": "TACO BELL #8924 AUSTIN TX", "type": "MISC_DEBIT", "amount": -9.87, "balance": 2005.67, "pending": false },
+        { "date": "2026-03-20", "description": "DAVE & BUSTERS AUSTIN TX", "type": "MISC_DEBIT", "amount": -45.00, "balance": 2015.54, "pending": false },
+        { "date": "2026-03-19", "description": "SUSHI ZUSHI AUSTIN TX", "type": "MISC_DEBIT", "amount": -72.30, "balance": 2060.54, "pending": false },
+        { "date": "2026-03-18", "description": "EXXON MOBIL 83924 AUSTIN TX", "type": "MISC_DEBIT", "amount": -48.90, "balance": 2132.84, "pending": false },
+        { "date": "2026-03-17", "description": "NIKE.COM BEAVERTON OR", "type": "MISC_DEBIT", "amount": -134.99, "balance": 2181.74, "pending": false },
+        { "date": "2026-03-16", "description": "WHATABURGER #612 AUSTIN TX", "type": "MISC_DEBIT", "amount": -11.23, "balance": 2316.73, "pending": false }
+      ]
+    },
+    "checking_7944": {
+      "name": "Total Checking (...3291)",
+      "currentBalance": 1842.50,
+      "transactions": [
+        { "date": "2026-03-28", "description": "Zelle payment to ALEX M", "type": "MISC_DEBIT", "amount": -75.00, "balance": 1842.50, "pending": false },
+        { "date": "2026-03-15", "description": "FREELANCE CLIENT ACH PMT", "type": "ACH_CREDIT", "amount": 620.00, "balance": 1917.50, "pending": false },
+        { "date": "2026-03-05", "description": "ETSY SELLER DEPOSIT", "type": "ACH_CREDIT", "amount": 340.00, "balance": 1297.50, "pending": false }
+      ]
+    },
+    "savings_4296": {
+      "name": "Chase Savings (...6731)",
+      "currentBalance": 8450.00,
+      "transactions": [
+        { "date": "2026-04-02", "description": "ONLINE TRANSFER FROM CHK ...8842", "type": "ACCT_XFER", "amount": 1800, "balance": 8450.00, "pending": false },
+        { "date": "2026-03-22", "description": "ONLINE TRANSFER FROM CHK ...8842", "type": "ACCT_XFER", "amount": 1500, "balance": 6650.00, "pending": false },
+        { "date": "2026-03-07", "description": "ONLINE TRANSFER FROM CHK ...8842", "type": "ACCT_XFER", "amount": 1200, "balance": 5150.00, "pending": false }
+      ]
+    }
+  }
+}

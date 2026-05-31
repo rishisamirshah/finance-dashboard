@@ -1,0 +1,19 @@
+# Keep the build context (and image) small and secret-free.
+.git
+.gitignore
+.next
+node_modules
+out
+build
+*.log
+.DS_Store
+
+# Never bake secrets or local config into the image.
+.env
+.env.*
+certs/
+
+# Docs / editor artifacts not needed at runtime.
+**/.cursor/
+**/.claude/
+README.md

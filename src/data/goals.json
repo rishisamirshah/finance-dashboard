@@ -1,0 +1,15 @@
+{
+  "goals": [
+    {
+      "id": "savings",
+      "name": "Emergency Fund",
+      "target": 10000,
+      "saved": 0,
+      "icon": "shield",
+      "color": "#22c55e",
+      "priority": 1,
+      "perPaycheckAllocation": 500,
+      "notes": "Build up 3–6 months of expenses. Edit this goal in Settings."
+    }
+  ]
+}

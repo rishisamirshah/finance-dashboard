@@ -1,0 +1,56 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.stackdump
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files — never commit your real secrets, but keep the template tracked
+.env*
+!.env.example
+
+# sensitive data
+/certs/
+/statements/
+*.pdf
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Data files in src/data/ are intentionally tracked: the build statically
+# imports them, so the placeholder JSON (transactions.json, goals.json, etc.)
+# must stay in the repo or `next build` fails.
+#
+# IMPORTANT: once you connect a bank, your real synced financial data
+# accumulates in src/data/transactions.json (and the other data files) on disk.
+# Keep your fork/deployment PRIVATE and do NOT commit or push real data.

@@ -1,0 +1,15 @@
+# Optional Railway deploy config. See https://docs.railway.com/reference/config-as-code
+#
+# Deploying is a bonus — the primary way to run this app is locally with
+# `npm run dev`. If you do deploy, provision a Volume in the Railway dashboard
+# and set its mount path to /data so your data files, Teller certs, and saved
+# bank tokens survive redeploys.
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
+numReplicas = 1
